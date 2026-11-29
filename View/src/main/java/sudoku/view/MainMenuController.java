@@ -270,7 +270,11 @@ public class MainMenuController implements Initializable {
     @FXML
     public Label author2Label;
     @FXML
+    public Label author3Label;
+    @FXML
     public Label universityLabel;
+    @FXML
+    public Label editorLabel;
 
     private void displayAuthors() {
         ResourceBundle authorsResourceBundle = LanguageEnum.getAuthorsResourceBundle();
@@ -283,5 +287,11 @@ public class MainMenuController implements Initializable {
 
         String author2 = authorsResourceBundle.getString("247027");
         author2Label.setText(author2);
+
+        String edit = authorsResourceBundle.getString("editor");
+        editorLabel.setText(edit);
+
+        String author3 = authorsResourceBundle.getString("123456");
+        author3Label.setText(author3);
     }
 }

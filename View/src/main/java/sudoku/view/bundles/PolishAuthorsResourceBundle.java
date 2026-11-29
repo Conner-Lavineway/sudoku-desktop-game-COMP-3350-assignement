@@ -10,6 +10,8 @@ public class PolishAuthorsResourceBundle extends ListResourceBundle {
                 { "university", "Politechnika Łódzka" },
                 { "247026", "Oskar Kacprzak" },
                 { "247027", "Wojciech Kapica" },
+                { "editor", "Edited By" },
+                { "123456", "Conner Lavineway" },
         };
 
     }
