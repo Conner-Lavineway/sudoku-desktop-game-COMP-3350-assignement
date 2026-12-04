@@ -25,6 +25,7 @@ public class SudokuBoardTest {
             fail("solveGame() threw an InvalidSudokuException");
         }
         assertTrue(sudokuBoard.isValidSudoku());
+        //TODO: Dev code
         // printBoard(sudokuBoard);
     }
 
@@ -188,6 +189,7 @@ public class SudokuBoardTest {
         };
     }
 
+    //TODO: dev code in test
     // private static void printBoard(SudokuBoard board) {
     //     for (int i = 0; i < SudokuBoard.BOARD_SIZE; i++) {
     //         for (int j = 0; j < SudokuBoard.BOARD_SIZE; j++) {
